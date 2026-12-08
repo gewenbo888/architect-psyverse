@@ -67,9 +67,44 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Civilization Architect — 文明架构师",
+    url: "https://architect.psyverse.fun/",
+    applicationCategory: "EducationalApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    inLanguage: ["en", "zh-CN"],
+    description:
+      "Compare ten historical civilizations across seven quantitative dimensions, run a 200-year collapse simulator, and design resilient systems.",
+    author: {
+      "@type": "Person",
+      name: "Gewenbo",
+      url: "https://psyverse.fun",
+      sameAs: ["https://psyverse.fun/payment", "https://psyverse.fun/pay"],
+    },
+    isPartOf: { "@type": "WebSite", name: "Psyverse", url: "https://psyverse.fun/" },
+    relatedLink: [
+      "https://bluefruit.psyverse.fun/",
+      "https://ai-for-money.psyverse.fun/",
+      "https://aha.psyverse.fun/",
+      "https://chainmind.psyverse.fun/",
+      "https://convergence.psyverse.fun/",
+      "https://ideaspace.psyverse.fun/",
+      "https://ledger.psyverse.fun/",
+      "https://psyverse.fun/pay",
+      "https://psyverse.fun/payment",
+    ],
+  };
+
   return (
     <html lang="en" className={`${cinzel.variable} ${inter.variable} ${mono.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <ArchProvider>
           <Nav />
           {children}
