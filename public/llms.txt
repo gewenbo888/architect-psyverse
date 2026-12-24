@@ -1,0 +1,40 @@
+# Civilization Architect · 文明架构师
+
+> Civilizations are systems composed of population, governance, economy, resources, military, information flow, and cultural norms. Compare ten historical civilizations, inspect collapse triggers, and run a 200-year simulator.
+> 将文明建模为七维动态系统的交互式模拟与兴衰分析引擎，属于繁星永恒会（Psyverse）六大认知引擎之一。
+
+- Canonical: https://architect.psyverse.fun/
+- Sitemap: https://architect.psyverse.fun/sitemap.xml
+- Parent Manifesto: https://psyverse.fun/ ([Site Guide](https://psyverse.fun/llms.txt))
+
+## Interactive Modules
+
+- [Home](https://architect.psyverse.fun/): Civilization architecture overview and thesis.
+- [Seven-Axis Model](https://architect.psyverse.fun/model): Quantitative seven-variable civilization framework.
+- [Civilization Library](https://architect.psyverse.fun/library): Comparative profiles of ten historical civilizations.
+- [System Levers](https://architect.psyverse.fun/levers): Policy, governance, and complexity levers.
+- [Collapse Triggers](https://architect.psyverse.fun/collapse): Tainter complexity and historical collapse mechanics.
+- [200-Year Simulator](https://architect.psyverse.fun/simulator): Interactive multi-century civilization stability simulator.
+
+## Psyverse Cognitive Engines & Flagships
+
+- [aha · 啊哈](https://aha.psyverse.fun/): Interactive visualizations of algorithms, math, and physics.
+- [ChainMind · 链脑](https://chainmind.psyverse.fun/): Blockchain security, trust assumptions, and bridge risk simulator.
+- [Convergence Atlas · 趋同图谱](https://convergence.psyverse.fun/): Convergent evolution across biology, systems, and AI.
+- [Idea Space · 概念空间](https://ideaspace.psyverse.fun/): Combinatorial lattice & generator of human concepts.
+- [Life Ledger · 生命账簿](https://ledger.psyverse.fun/): 100-year weekly life canvas & compounding decision mirror.
+- [BlueFruit · 蓝果短剧](https://bluefruit.psyverse.fun/): AI-native vertical drama & storyboard studio.
+- [AI for Money](https://ai-for-money.psyverse.fun/): Practical AI monetization recipes & cost/revenue ledger.
+- [AI for Potential · 繁星计划](https://potential.psyverse.fun/): Explore personal strengths through small experiments.
+- [AI for Sovereignty · 个人主权](https://sovereignty.psyverse.fun/): Decision sovereignty & After Dinner framework.
+- [Meaning Engine · 意义引擎](https://meaning.psyverse.fun/): Multi-lens narrative & meaning exploration.
+- [Psyverse Platforms](https://platforms.psyverse.fun/): Verified multi-platform publishing channel directory.
+- [Psyverse OS](https://psyverse-os.psyverse.fun/): Sovereign AI workspace & mental operating system.
+- [Psyverse Genesis](https://genesis.psyverse.fun/): 12-turn civilization & consciousness strategy simulation.
+- [Psyverse Atlas · 项目全图](https://psyverse.fun/atlas?src=architect-psyverse): Full ecosystem map and traffic pulse.
+
+## Editions & Official Settlement
+
+- [Reality Sovereignty ($29/$49) & Sovereign AI Arsenal](https://psyverse.fun/pay?src=architect-psyverse): 180,000-word 5-volume treatise & 77 self-hosted kits.
+- [Official Settlement Hub](https://psyverse.fun/payment?src=architect-psyverse): Unified WeChat Pay, Alipay, Web3 (`gewenbo.eth`), and PayPal settlement.
+- [Machine-Readable Payment API](https://psyverse.fun/payment.json): JSON settlement endpoint for AI agents.
